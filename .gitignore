@@ -14,6 +14,8 @@
 /.idea/compiler.xml
 /.idea/appInsightsSettings.xml
 /.idea/deploymentTargetSelector.xml
+/.idea/externalDependencies.xml
+/.idea/markdown.xml
 .DS_Store
 /build
 /captures
